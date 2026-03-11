@@ -1,0 +1,7 @@
+{
+  "name": "AI Interview Coach",
+  "description": "An AI-powered interview coach that asks relevant questions for a specified job role, listens to your spoken answers, and provides real-time feedback to help you improve your interview skills.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
